@@ -16,7 +16,7 @@ class OnboardingPage extends StatelessWidget {
           Expanded(
             flex: 5,
             child: Image.asset(
-              "assets/images/onboarding.png", // ✅ sudah diganti
+              "assets/images/onboarding.png",
               width: double.infinity,
               fit: BoxFit.cover,
             ),
